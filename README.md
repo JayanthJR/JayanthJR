@@ -2,7 +2,7 @@
 
 **Data Engineer** with 4+ years building real-time & batch data pipelines on AWS.
 Currently at Cardinal Health (Texas), processing 2M+ records daily.
-MS in Data Science @ University of North Texas (GPA: 9.8/10).
+MS in Data Science @ University of North Texas (GPA: 3.92/4).
 
 ---
 
