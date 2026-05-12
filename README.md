@@ -34,8 +34,8 @@ MS in Data Science @ University of North Texas (GPA: 9.8/10).
 
 | Project | Stack | Highlights |
 |---|---|---|
-| [🏥 Clinical Decision Support LLM](https://github.com/jahnav/clinical-decision-support) | Python · AWS Lambda · ETL | Real-time patient risk alerts, <300ms latency |
-| [🔗 Supply Chain Digital Twin](https://github.com/jahnav/supply-chain-digital-twin) | SQL · Airflow · Python | 60% faster report prep, demand forecasting |
+| [🏥 Clinical Decision Support LLM]((https://github.com/JayanthJR/LLM-Powered-Clinical-Decision-Support-System)) | Python · AWS Lambda · ETL | Real-time patient risk alerts, <300ms latency |
+| [🔗 Supply Chain Digital Twin](https://github.com/JayanthJR/supply-chain-digital-twin) | SQL · Airflow · Python | 60% faster report prep, demand forecasting |
 
 ---
 
